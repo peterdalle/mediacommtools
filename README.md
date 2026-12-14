@@ -161,7 +161,8 @@ Media data:
 
 - [Internet Archive](https://archive.org/) - non-profit digital library offering free universal access to books, movies & music (online tool).
 - [Wayback Machine](https://archive.org/web/) - 343 billion archived web pages from Internet Archive (online tool).
-- [archive.is](https://archive.is/) - take a snapshot of a webpage that will always be online even if the original page disappears (online tool).- [Cotton for Journalists](https://www.heycotton.app/for/journalists) - follows a story as it moves, keeps pages before they change, and turns interviews into notes you can search (Chrome extension).
+- [archive.is](https://archive.is/) - take a snapshot of a webpage that will always be online even if the original page disappears (online tool).
+- [Cotton for Journalists](https://www.heycotton.app/for/journalists) - follows a story as it moves, keeps pages before they change, and turns interviews into notes you can search (Chrome extension).
 - [HTTrack Website Copier](https://www.httrack.com/) - download website to a local directory, building recursively all directories, getting HTML, images, and other files with the original site's relative link-structure (Windows/Mac/Linux).
 - [ArchiveBox](https://archivebox.io/) - self-hosted internet archiving solution to collect, save, and view sites you want to preserve offline (self-hosted/Docker).
 

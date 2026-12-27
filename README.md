@@ -75,6 +75,7 @@ Media data:
 - [TAPoR](http://tapor.ca/) - curated lists of widely used research tools in the digital humanities for studying texts.
 - [Datavyu](https://datavyu.org/) - code and annotate video (Win/Mac app).
 - [Sentiment Classification for News Articles](https://pypi.org/project/NewsSentiment/) - easy-to-use, high-quality sentiment classification for news articles (Python).
+- [DOCA – Database of Variables for Content Analysis](https://www.hope.uzh.ch/doca) - Open-access research database providing peer-reviewed content-analytical variables, theoretical constructs, and documented operationalizations to support the methodological design of quantitative content analyses.
 
 ## Compare differences between texts, find duplicate files
 
